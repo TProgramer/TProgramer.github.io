@@ -1,4 +1,4 @@
-@import "tailwindcss";
+@import "@astrojs/starlight-tailwind";
 
 :root,
 :root[data-theme] {
