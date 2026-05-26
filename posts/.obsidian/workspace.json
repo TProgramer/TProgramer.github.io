@@ -4,19 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "8c3866138ff3ec1b",
+        "id": "39b7aa2a467845a9",
         "type": "tabs",
         "children": [
           {
-            "id": "aa61addf7e455590",
+            "id": "7541d073a978ad59",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "assets/투닝 챗 프로젝트/탈옥 방지 프롬프트.pdf"
+                "file": "박종호_경력기술서.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "탈옥 방지 프롬프트"
+              "icon": "lucide-file",
+              "title": "박종호_경력기술서"
             }
           }
         ]
@@ -81,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "aefda29184d64553",
@@ -187,8 +188,13 @@
       "bases:새 베이스 생성하기": false
     }
   },
-  "active": "aa61addf7e455590",
+  "active": "7541d073a978ad59",
   "lastOpenFiles": [
+    "assets/박종호_경력기술서",
+    "assets/박종호_경력기술서/박종호_경력기술서.pdf",
+    "assets/Test",
+    "박종호_경력기술서.md",
+    "assets/투닝 챗 프로젝트/탈옥 방지 프롬프트.pdf",
     "assets/투닝 챗 프로젝트/file-20260423155549449.png",
     "assets/투닝 챗 프로젝트/file-20260423172958057.png",
     "assets/투닝 챗 프로젝트/file-20260605195513810.png",
@@ -199,8 +205,6 @@
     "assets/투닝 챗 프로젝트/화면 기록 2026-06-05 오후 7.54.49.gif",
     "assets/투닝 챗 프로젝트/화면 기록 2026-06-05 오후 7.41.43.gif",
     "assets/투닝 챗 프로젝트/화면 기록 2025-09-17 오후 5.11.23.gif",
-    "assets/투닝 챗 프로젝트/화면 기록 2025-09-17 오후 4.57.16.gif",
-    "assets/투닝 챗 프로젝트/탈옥 방지 프롬프트.pdf",
     "투닝 챗 프로젝트.md",
     "툰스퀘어 퇴사 회고.md",
     "강사님 마이페이지.md",
